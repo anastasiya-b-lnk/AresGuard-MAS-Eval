@@ -65,12 +65,3 @@ Neighbor data older than 300 s, tilt of 15Â° or more, IMU/camera mismatch of 10Â
 - Seven scenarios is a small sample. Gray zones (for example slip 0.2 to 0.45) are not covered.
 - RPN values are not used: they were estimates, and targets were visible to the agents.
 
-## Next steps
-
-- Re-run the agents with target scores removed, explicit units ("20 min") and every card signal in the input.
-- Compute RPN in code on one fixed scale.
-- Add gray-zone and multi-fault 
-
-## Credits
-
-Images from NASA/JPL-Caltech, where used in the write-up. Write-up: [link to Notion page].
