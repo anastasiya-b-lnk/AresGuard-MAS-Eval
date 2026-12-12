@@ -69,11 +69,7 @@ Neighbor data older than 300 s, tilt of 15Â° or more, IMU/camera mismatch of 10Â
 
 - Re-run the agents with target scores removed, explicit units ("20 min") and every card signal in the input.
 - Compute RPN in code on one fixed scale.
-- Add gray-zone and multi-fault tests.
-
-## AI assistance
-
-The code and tests were written with AI assistance (Claude).
+- Add gray-zone and multi-fault 
 
 ## Credits
 
